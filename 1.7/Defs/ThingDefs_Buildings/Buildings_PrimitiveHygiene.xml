@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BasedFixture">
+        <defName>PrimitiveToilets_DirtHoleToilet</defName>
+        <label>pit toilet</label>
+        <description>A shallow hole dug directly into the earth with wooden planks laid across. Must be emptied manually or can be deconstructed to fill in the hole.</description>
+        <thingClass>PrimitiveToilets.Building_DirtHoleToilet</thingClass>
+
+        <comps Inherit="False">
+            <li Class="CompProperties_Forbiddable" />
+        </comps>
+
+        <minifiedDef Inherit="False" />
+        <thingCategories Inherit="False" />
+        <placeWorkers Inherit="False" />
+        <drawPlaceWorkersWhileSelected>false</drawPlaceWorkersWhileSelected>
+
+        <graphicData>
+            <texPath>Things/Building/Hygiene/DirtHoleToilet</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1,1)</drawSize>
+        </graphicData>
+
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <statBases>
+            <MaxHitPoints>40</MaxHitPoints>
+            <WorkToBuild>250</WorkToBuild>
+            <Flammability>1.0</Flammability>
+            <Beauty>-10</Beauty>
+            <Cleanliness>-5</Cleanliness>
+            <Mass>5</Mass>
+        </statBases>
+
+        <fillPercent>0.15</fillPercent>
+        <costList>
+            <WoodLog>2</WoodLog>
+        </costList>
+        <pathCost>8</pathCost>
+        <rotatable>false</rotatable>
+        <castEdgeShadows>false</castEdgeShadows>
+        <designationCategory>Hygiene</designationCategory>
+        <terrainAffordanceNeeded>Diggable</terrainAffordanceNeeded>
+    </ThingDef>
+
+</Defs>

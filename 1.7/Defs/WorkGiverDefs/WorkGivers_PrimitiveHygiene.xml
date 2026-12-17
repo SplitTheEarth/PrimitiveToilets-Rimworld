@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <WorkGiverDef>
+        <defName>PrimitiveToilets_EmptyDirtHoleToilet</defName>
+        <label>empty pit toilet</label>
+        <giverClass>PrimitiveToilets.WorkGiver_EmptyPitToilet</giverClass>
+        <workType>Cleaning</workType>
+        <priorityInType>95</priorityInType>
+        <verb>empty</verb>
+        <gerund>emptying</gerund>
+        <scanThings>true</scanThings>
+        <canBeDoneByMechs>false</canBeDoneByMechs>
+    </WorkGiverDef>
+</Defs>

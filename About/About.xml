@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Primitive Toilets</name>
+    <author>Split</author>
+    <packageId>Split.PrimitiveToilets</packageId>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>Dubwise.DubsBadHygiene</packageId>
+            <displayName>Dubs Bad Hygiene</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/836308268</steamWorkshopUrl>
+            <alternativePackageIds IgnoreIfNoMatchingField="True">
+                <li>Dubwise.DubsBadHygiene.Lite</li>
+            </alternativePackageIds>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>Dubwise.DubsBadHygiene</li>
+        <li>Dubwise.DubsBadHygiene.Lite</li>
+    </loadAfter>
+    <description>Adds lightweight, tech-free primitive hygiene options for tribal, Neolithic, and early-game colonies using Dubs Bad Hygiene.
+
+        Features:
+        - Pit Toilet: A simple hole dug into the earth with wooden planks laid across. Requires no plumbing, water supply, or research, and can be emptied manually by colonists when full.
+
+        Designed to bridge the early-game hygiene gap in low-tech playthroughs and progression modpacks.</description>
+</ModMetaData>
